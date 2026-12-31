@@ -1,0 +1,12 @@
+metric,score,percentage
+Intent Accuracy,1.0,100.0
+Routing Accuracy,1.0,100.0
+Status Accuracy,0.9,90.0
+Answer Success Rate,0.8125,81.25
+Fallback Accuracy,1.0,100.0
+End-to-End Source Hit Rate,0.6875,68.75
+Source Hit Rate Among Successful Answers,0.8461538461538461,84.62
+Limitation Accuracy,0.9666666666666667,96.67
+Required Limitation Success Rate,0.9,90.0
+Out-of-Scope Rejection Rate,1.0,100.0
+Error Rate,0.0,0.0

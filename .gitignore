@@ -1,0 +1,44 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/
+data/processed/
+
+# ML models and embeddings
+models/
+vector_db/
+
+# SQLite database and chat history
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

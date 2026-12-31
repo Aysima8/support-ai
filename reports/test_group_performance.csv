@@ -1,0 +1,6 @@
+test_group,total_tests,correct_tests,accuracy,accuracy_percentage
+Out-of-Scope,4,4,1.0,100.0
+Product Not Verified,4,4,1.0,100.0
+RAG,6,4,0.6666666666666666,66.67
+RAG + Limitation,10,9,0.9,90.0
+Unsupported Intent,6,6,1.0,100.0

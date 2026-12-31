@@ -1,0 +1,14 @@
+metric,value
+Total Queries,30.0
+Total Successful Answers,13.0
+Total LLM Calls,15.0
+Average Response Time (seconds),1.5722
+Median Response Time (seconds),0.1511
+P95 Response Time (seconds),8.6836
+Average Successful Response Time (seconds),3.4744
+Average Fallback Response Time (seconds),0.1176
+Total Prompt Tokens,15727.0
+Total Completion Tokens,4484.0
+Total Tokens,20211.0
+Average Tokens per LLM Call,1347.4
+Invalid Source Count,0.0

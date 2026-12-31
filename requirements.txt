@@ -1,0 +1,37 @@
+# Data Analysis
+pandas
+numpy
+matplotlib
+seaborn
+pyarrow
+
+# Machine Learning & NLP
+scikit-learn
+nltk
+joblib
+
+# RAG & Embedding
+sentence-transformers
+chromadb
+langchain
+langchain-community
+langchain-text-splitters
+
+# LLM & AI Gateway
+openai
+litellm
+python-dotenv
+
+# Backend
+fastapi
+uvicorn
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# Notebook & Testing
+jupyter
+ipykernel
+pytest
